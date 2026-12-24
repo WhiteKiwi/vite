@@ -42,7 +42,7 @@ jobs:
               core.setOutput('skip', 'true');
             }
 
-      - uses: warpdotdev/oz-agent-action@827a9ad5438c195eb9d1d9a7acece3a8000be512 # v1
+      - uses: warpdotdev/oz-agent-action@827a9ad5438c195eb9d1d9a7acece3a8000be512 # v1.0.9
         if: steps.detect.outputs.skip == 'false'
         id: agent
         with:
